@@ -1,3 +1,3 @@
 Welcome to the Chapter-Assignment---Getting-started-with-Python---Project-0 wiki!
-![image](https://user-images.githubusercontent.com/99493026/230968474-a5e673ac-5091-4155-a949-be816aa379f0.png)
+
 
